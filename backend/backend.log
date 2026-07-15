@@ -1,0 +1,177 @@
+INFO:     Will watch for changes in these directories: ['/Users/ashu/Desktop/mps1/youtube-summarizer/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [3523] using StatReload
+/Users/ashu/Desktop/mps1/youtube-summarizer/backend/venv/lib/python3.14/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.2.0)/charset_normalizer (3.4.5) doesn't match a supported version!
+  warnings.warn(
+INFO:     Started server process [3526]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49692 - "OPTIONS /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    8.62MiB at  Unknown B/s ETA UnknownDownloading audio from https://youtu.be/Emea4wE_KZU?si=K5KcOZNkDBN2-iVG...
+[download]   0.0% of    8.62MiB at    2.27MiB/s ETA 00:03  [download]   0.1% of    8.62MiB at    4.49MiB/s ETA 00:01[download]   0.2% of    8.62MiB at    8.59MiB/s ETA 00:01[download]   0.4% of    8.62MiB at  958.83KiB/s ETA 00:09[download]   0.7% of    8.62MiB at  786.24KiB/s ETA 00:11[download]   1.4% of    8.62MiB at  972.02KiB/s ETA 00:08[download]   2.9% of    8.62MiB at    1.51MiB/s ETA 00:05[download]   5.8% of    8.62MiB at    2.05MiB/s ETA 00:03[download]  11.6% of    8.62MiB at    3.25MiB/s ETA 00:02[download]  23.2% of    8.62MiB at    4.90MiB/s ETA 00:01[download]  46.4% of    8.62MiB at    6.51MiB/s ETA 00:00[download]  92.8% of    8.62MiB at    8.21MiB/s ETA 00:00[download] 100.0% of    8.62MiB at    8.59MiB/s ETA 00:00[download] 100% of    8.62MiB in 00:00:01 at 4.99MiB/s                                                         Transcribing audio...
+Loading Whisper 'tiny' model (CPU, 8 threads)...
+Model ready.
+Transcribing /tmp/e0e6f53f-1cfd-48b4-9512-3ecff52592ca.wav ...
+Detected language: English
+  0%|          | 0/66363 [00:00<?, ?frames/s]  4%|▍         | 2616/66363 [00:00<00:16, 3967.95frames/s]  7%|▋         | 4936/66363 [00:01<00:15, 4029.61frames/s] 12%|█▏        | 7848/66363 [00:02<00:16, 3647.69frames/s] 16%|█▌        | 10528/66363 [00:02<00:15, 3585.41frames/s] 20%|█▉        | 12976/66363 [00:03<00:15, 3472.79frames/s] 23%|██▎       | 15432/66363 [00:04<00:14, 3461.16frames/s] 27%|██▋       | 17922/66363 [00:09<00:40, 1203.29frames/s] 31%|███       | 20418/66363 [00:10<00:30, 1496.34frames/s] 35%|███▌      | 23234/66363 [00:10<00:22, 1909.76frames/s] 39%|███▊      | 25618/66363 [00:11<00:19, 2131.53frames/s] 43%|████▎     | 28422/66363 [00:12<00:15, 2431.00frames/s] 47%|████▋     | 31418/66363 [00:13<00:13, 2632.07frames/s] 52%|█████▏    | 34182/66363 [00:14<00:12, 2654.17frames/s] 55%|█████▌    | 36670/66363 [00:15<00:10, 2732.87frames/s] 59%|█████▉    | 39302/66363 [00:15<00:09, 2819.04frames/s] 64%|██████▎   | 42154/66363 [00:16<00:08, 2943.62frames/s] 67%|██████▋   | 44598/66363 [00:17<00:07, 2813.65frames/s] 72%|███████▏  | 47590/66363 [00:18<00:06, 2909.03frames/s] 75%|███████▌  | 49894/66363 [00:19<00:05, 2985.39frames/s] 80%|███████▉  | 52894/66363 [00:20<00:04, 3118.50frames/s] 84%|████████▎ | 55442/66363 [00:21<00:03, 3171.85frames/s] 87%|████████▋ | 58002/66363 [00:22<00:02, 3123.03frames/s] 91%|█████████▏| 60710/66363 [00:22<00:01, 3224.88frames/s] 96%|█████████▌| 63510/66363 [00:23<00:00, 3132.88frames/s]100%|██████████| 66363/66363 [00:24<00:00, 3138.91frames/s]100%|██████████| 66363/66363 [00:24<00:00, 2693.03frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['Max player', 'beta pruning algorithm', 'player', 'Max', 'pruning algorithm']
+Keywords detected: ['infinity', 'Player', 'equal', 'max player', 'minus infinity']
+Keywords detected: ['beta', 'alpha', 'player', 'smallest', 'replace']
+Keywords detected: ['beta', 'alpha', 'player', 'information', 'nodes']
+Keywords detected: ['beta', 'alpha', 'path', 'parent', 'propagate']
+Keywords detected: ['beta', 'Alpha', 'smallest', 'pass that information', 'information']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:49692 - "POST /summarize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49732 - "GET /languages HTTP/1.1" 404 Not Found
+[download]   0.0% of    8.62MiB at  257.67KiB/s ETA 00:34Downloading audio from https://youtu.be/Emea4wE_KZU?si=K5KcOZNkDBN2-iVG...
+[download]   0.0% of    8.62MiB at  555.76KiB/s ETA 00:15[download]   0.1% of    8.62MiB at    1.16MiB/s ETA 00:07[download]   0.2% of    8.62MiB at    2.33MiB/s ETA 00:03[download]   0.4% of    8.62MiB at  790.17KiB/s ETA 00:11[download]   0.7% of    8.62MiB at  620.48KiB/s ETA 00:14[download]   1.4% of    8.62MiB at  926.22KiB/s ETA 00:09[download]   2.9% of    8.62MiB at    1.30MiB/s ETA 00:06[download]   5.8% of    8.62MiB at    1.85MiB/s ETA 00:04[download]  11.6% of    8.62MiB at    3.03MiB/s ETA 00:02[download]  23.2% of    8.62MiB at    4.94MiB/s ETA 00:01[download]  46.4% of    8.62MiB at    5.19MiB/s ETA 00:00[download]  92.8% of    8.62MiB at    6.57MiB/s ETA 00:00[download] 100.0% of    8.62MiB at    6.35MiB/s ETA 00:00[download] 100% of    8.62MiB in 00:00:04 at 2.12MiB/s                                                         Transcribing audio...
+Transcribing /tmp/fbf27cc2-3f74-42f0-a967-277e5518a9c7.wav ...
+Detected language: English
+  0%|          | 0/66363 [00:00<?, ?frames/s]  4%|▍         | 2616/66363 [00:00<00:13, 4765.76frames/s]  7%|▋         | 4936/66363 [00:01<00:14, 4197.47frames/s] 12%|█▏        | 7848/66363 [00:01<00:14, 3947.28frames/s] 16%|█▌        | 10528/66363 [00:02<00:13, 4069.26frames/s] 20%|█▉        | 12976/66363 [00:03<00:14, 3740.91frames/s] 23%|██▎       | 15432/66363 [00:04<00:14, 3408.10frames/s] 27%|██▋       | 17868/66363 [00:09<00:44, 1080.97frames/s] 31%|███       | 20268/66363 [00:10<00:35, 1307.52frames/s] 35%|███▍      | 23192/66363 [00:11<00:25, 1700.63frames/s] 39%|███▊      | 25672/66363 [00:12<00:21, 1873.65frames/s] 43%|████▎     | 28484/66363 [00:13<00:16, 2272.00frames/s] 47%|████▋     | 31020/66363 [00:13<00:14, 2458.28frames/s] 51%|█████     | 33846/66363 [00:14<00:12, 2708.37frames/s] 55%|█████▌    | 36738/66363 [00:15<00:10, 2695.22frames/s] 59%|█████▉    | 39298/66363 [00:16<00:09, 2966.08frames/s] 64%|██████▎   | 42278/66363 [00:17<00:08, 2940.74frames/s] 67%|██████▋   | 44734/66363 [00:18<00:07, 2817.37frames/s] 72%|███████▏  | 47730/66363 [00:19<00:06, 2868.59frames/s] 76%|███████▌  | 50258/66363 [00:20<00:05, 2790.93frames/s] 80%|████████  | 53202/66363 [00:21<00:04, 2813.82frames/s] 84%|████████▍ | 55762/66363 [00:22<00:03, 2881.00frames/s] 88%|████████▊ | 58318/66363 [00:23<00:02, 3083.50frames/s] 92%|█████████▏| 61244/66363 [00:23<00:01, 3201.73frames/s] 96%|█████████▋| 63904/66363 [00:24<00:00, 3306.09frames/s]100%|██████████| 66363/66363 [00:25<00:00, 3260.98frames/s]100%|██████████| 66363/66363 [00:25<00:00, 2610.34frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['Max player', 'beta pruning algorithm', 'player', 'Max', 'pruning algorithm']
+Keywords detected: ['alpha', 'beta', 'infinity', 'equals', 'beta equals']
+Keywords detected: ['beta', 'alpha', 'smallest', 'infinity', 'player']
+Keywords detected: ['beta', 'alpha', 'player', 'information', 'nodes']
+Keywords detected: ['beta', 'alpha', 'parent', 'pair', 'propagate']
+Keywords detected: ['beta', 'alpha', 'replace beta', 'replace', 'smallest']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:49775 - "POST /summarize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50512 - "OPTIONS /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    7.84MiB at   66.30KiB/s ETA 02:01Downloading audio from https://youtu.be/kmeaG_BQZ7M?si=JqzRFd5zIrX_o100...
+[download]   0.0% of    7.84MiB at  194.51KiB/s ETA 00:41[download]   0.1% of    7.84MiB at  448.29KiB/s ETA 00:17[download]   0.2% of    7.84MiB at  949.95KiB/s ETA 00:08[download]   0.4% of    7.84MiB at  803.19KiB/s ETA 00:09[download]   0.8% of    7.84MiB at  911.06KiB/s ETA 00:08[download]   1.6% of    7.84MiB at    1.14MiB/s ETA 00:06[download]   3.2% of    7.84MiB at    1.54MiB/s ETA 00:04[download]   6.4% of    7.84MiB at    2.09MiB/s ETA 00:03[download]  12.7% of    7.84MiB at    2.83MiB/s ETA 00:02[download]  25.5% of    7.84MiB at    3.96MiB/s ETA 00:01[download]  51.0% of    7.84MiB at    5.30MiB/s ETA 00:00[download] 100.0% of    7.84MiB at    6.24MiB/s ETA 00:00[download] 100% of    7.84MiB in 00:00:01 at 5.13MiB/s                                                         Transcribing audio...
+Transcribing /tmp/4111dbb1-a243-4dcf-b0aa-6a0c771378be.wav ...
+Detected language: English
+  0%|          | 0/46776 [00:00<?, ?frames/s]  5%|▌         | 2456/46776 [00:00<00:10, 4421.94frames/s] 11%|█▏        | 5280/46776 [00:01<00:08, 4745.13frames/s] 18%|█▊        | 8216/46776 [00:01<00:08, 4459.53frames/s] 23%|██▎       | 10916/46776 [00:02<00:08, 4001.53frames/s] 28%|██▊       | 13300/46776 [00:03<00:07, 4276.74frames/s] 34%|███▍      | 15900/46776 [00:03<00:07, 4229.74frames/s] 40%|████      | 18720/46776 [00:04<00:06, 4008.77frames/s] 45%|████▌     | 21120/46776 [00:05<00:06, 4113.75frames/s] 51%|█████     | 23820/46776 [00:05<00:05, 4303.18frames/s] 57%|█████▋    | 26812/46776 [00:06<00:05, 3748.06frames/s] 63%|██████▎   | 29412/46776 [00:07<00:04, 3663.06frames/s] 69%|██████▉   | 32308/46776 [00:08<00:03, 3827.76frames/s] 73%|███████▎  | 34240/46776 [00:08<00:03, 3780.10frames/s] 78%|███████▊  | 36500/46776 [00:08<00:02, 4117.97frames/s] 84%|████████▍ | 39328/46776 [00:09<00:01, 4052.79frames/s] 89%|████████▉ | 41684/46776 [00:10<00:01, 3818.73frames/s] 94%|█████████▍| 44148/46776 [00:11<00:00, 3579.48frames/s] 98%|█████████▊| 46072/46776 [00:11<00:00, 3622.02frames/s]100%|██████████| 46776/46776 [00:12<00:00, 3140.81frames/s]100%|██████████| 46776/46776 [00:12<00:00, 3842.68frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'computer science']
+Keywords detected: ['thinking power', 'thinking', 'artificial', 'intelligence', 'power']
+Keywords detected: ['machine', 'pre-programmed', 'mission is behaves', 'taking', 'work']
+Keywords detected: ['program', 'intelligence', 'work', 'thinking power', 'power']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:50512 - "POST /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    7.84MiB at  116.52KiB/s ETA 01:08Downloading audio from https://youtu.be/kmeaG_BQZ7M?si=JqzRFd5zIrX_o100...
+[download]   0.0% of    7.84MiB at  311.59KiB/s ETA 00:25[download]   0.1% of    7.84MiB at  712.33KiB/s ETA 00:11[download]   0.2% of    7.84MiB at    1.47MiB/s ETA 00:05[download]   0.4% of    7.84MiB at  535.92KiB/s ETA 00:14[download]   0.8% of    7.84MiB at  508.84KiB/s ETA 00:15[download]   1.6% of    7.84MiB at  572.98KiB/s ETA 00:13[download]   3.2% of    7.84MiB at  898.13KiB/s ETA 00:08[download]   6.4% of    7.84MiB at    1.32MiB/s ETA 00:05[download]  12.7% of    7.84MiB at    2.21MiB/s ETA 00:03[download]  25.5% of    7.84MiB at    3.75MiB/s ETA 00:01[download]  51.0% of    7.84MiB at    5.95MiB/s ETA 00:00[download] 100.0% of    7.84MiB at    7.03MiB/s ETA 00:00[download] 100% of    7.84MiB in 00:00:01 at 6.29MiB/s                                                         Transcribing audio...
+Transcribing /tmp/a86ece0d-1525-422a-8c1e-cf1cfeb532cb.wav ...
+Detected language: English
+  0%|          | 0/46776 [00:00<?, ?frames/s]  5%|▌         | 2456/46776 [00:00<00:14, 3148.55frames/s] 11%|█▏        | 5280/46776 [00:01<00:11, 3621.16frames/s] 18%|█▊        | 8216/46776 [00:02<00:10, 3536.89frames/s] 23%|██▎       | 10916/46776 [00:03<00:10, 3336.31frames/s] 28%|██▊       | 13300/46776 [00:03<00:10, 3307.66frames/s] 34%|███▍      | 15900/46776 [00:04<00:10, 3049.46frames/s] 40%|████      | 18720/46776 [00:05<00:08, 3166.40frames/s] 45%|████▌     | 21120/46776 [00:06<00:07, 3253.28frames/s] 51%|█████     | 23820/46776 [00:07<00:06, 3324.16frames/s] 57%|█████▋    | 26812/46776 [00:08<00:06, 2936.81frames/s] 63%|██████▎   | 29412/46776 [00:09<00:05, 3056.49frames/s] 69%|██████▉   | 32308/46776 [00:09<00:04, 3310.98frames/s] 73%|███████▎  | 34240/46776 [00:10<00:03, 3603.84frames/s] 78%|███████▊  | 36500/46776 [00:10<00:02, 3622.98frames/s] 84%|████████▍ | 39328/46776 [00:11<00:02, 3280.03frames/s] 89%|████████▉ | 41684/46776 [00:12<00:01, 3012.06frames/s] 94%|█████████▍| 44148/46776 [00:13<00:00, 2802.08frames/s] 98%|█████████▊| 46072/46776 [00:14<00:00, 2641.90frames/s]100%|██████████| 46776/46776 [00:15<00:00, 2367.61frames/s]100%|██████████| 46776/46776 [00:15<00:00, 3048.93frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'computer science']
+Keywords detected: ['thinking power', 'thinking', 'artificial', 'intelligence', 'power']
+Keywords detected: ['machine', 'pre-programmed', 'mission is behaves', 'taking', 'work']
+Keywords detected: ['program', 'intelligence', 'work', 'thinking power', 'power']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:50517 - "POST /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    7.84MiB at  892.79KiB/s ETA 00:09Downloading audio from https://youtu.be/kmeaG_BQZ7M?si=JqzRFd5zIrX_o100...
+[download]   0.0% of    7.84MiB at    1.74MiB/s ETA 00:04[download]   0.1% of    7.84MiB at    3.65MiB/s ETA 00:02[download]   0.2% of    7.84MiB at    7.18MiB/s ETA 00:01[download]   0.4% of    7.84MiB at  723.01KiB/s ETA 00:11[download]   0.8% of    7.84MiB at  792.19KiB/s ETA 00:10[download]   1.6% of    7.84MiB at    1.03MiB/s ETA 00:07[download]   3.2% of    7.84MiB at    1.27MiB/s ETA 00:05[download]   6.4% of    7.84MiB at    1.99MiB/s ETA 00:03[download]  12.7% of    7.84MiB at    3.34MiB/s ETA 00:02[download]  25.5% of    7.84MiB at    5.18MiB/s ETA 00:01[download]  51.0% of    7.84MiB at    5.64MiB/s ETA 00:00[download] 100.0% of    7.84MiB at    6.85MiB/s ETA 00:00[download] 100% of    7.84MiB in 00:00:01 at 6.13MiB/s                                                         Transcribing audio...
+Transcribing /tmp/a58b88a2-f69b-4b79-9c9e-159e566766d2.wav ...
+Detected language: English
+  0%|          | 0/46776 [00:00<?, ?frames/s]  5%|▌         | 2456/46776 [00:00<00:09, 4881.44frames/s] 11%|█▏        | 5280/46776 [00:01<00:08, 4819.37frames/s] 18%|█▊        | 8216/46776 [00:01<00:09, 4161.27frames/s] 23%|██▎       | 10916/46776 [00:02<00:08, 4141.41frames/s] 28%|██▊       | 13300/46776 [00:03<00:08, 4098.50frames/s] 34%|███▍      | 15900/46776 [00:03<00:07, 4117.66frames/s] 40%|████      | 18720/46776 [00:04<00:07, 3958.78frames/s] 45%|████▌     | 21120/46776 [00:05<00:06, 4073.88frames/s] 51%|█████     | 23820/46776 [00:05<00:05, 4121.22frames/s] 57%|█████▋    | 26812/46776 [00:06<00:05, 3593.57frames/s] 63%|██████▎   | 29412/46776 [00:07<00:04, 3555.45frames/s] 69%|██████▉   | 32308/46776 [00:08<00:03, 3756.87frames/s] 73%|███████▎  | 34240/46776 [00:08<00:03, 3802.30frames/s] 78%|███████▊  | 36500/46776 [00:09<00:02, 4084.38frames/s] 84%|████████▍ | 39328/46776 [00:09<00:01, 3780.71frames/s] 89%|████████▉ | 41684/46776 [00:10<00:01, 3917.37frames/s] 94%|█████████▍| 44148/46776 [00:11<00:00, 3595.75frames/s] 98%|█████████▊| 46072/46776 [00:11<00:00, 3457.57frames/s]100%|██████████| 46776/46776 [00:12<00:00, 3296.42frames/s]100%|██████████| 46776/46776 [00:12<00:00, 3811.60frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'computer science']
+Keywords detected: ['thinking power', 'thinking', 'artificial', 'intelligence', 'power']
+Keywords detected: ['machine', 'pre-programmed', 'mission is behaves', 'taking', 'work']
+Keywords detected: ['program', 'intelligence', 'work', 'thinking power', 'power']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:50563 - "POST /summarize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51990 - "OPTIONS /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    6.72MiB at  768.19KiB/s ETA 00:08Downloading audio from https://youtu.be/Fo2iyeBZtW4?si=Ic2Q_2bmgaqdbpon...
+[download]   0.0% of    6.72MiB at    1.79MiB/s ETA 00:03[download]   0.1% of    6.72MiB at    3.71MiB/s ETA 00:01[download]   0.2% of    6.72MiB at    7.22MiB/s ETA 00:00[download]   0.5% of    6.72MiB at    4.54MiB/s ETA 00:01[download]   0.9% of    6.72MiB at    6.22MiB/s ETA 00:01[download]   1.8% of    6.72MiB at    8.11MiB/s ETA 00:00[download]   3.7% of    6.72MiB at    9.04MiB/s ETA 00:00[download]   7.4% of    6.72MiB at    7.90MiB/s ETA 00:00[download]  14.9% of    6.72MiB at    7.13MiB/s ETA 00:00[download]  29.8% of    6.72MiB at    7.01MiB/s ETA 00:00[download]  59.5% of    6.72MiB at    6.90MiB/s ETA 00:00[download] 100.0% of    6.72MiB at    6.85MiB/s ETA 00:00[download] 100% of    6.72MiB in 00:00:01 at 6.32MiB/s                                                         Transcribing audio...
+Transcribing /tmp/8edcb4b5-9c96-4a86-a39b-5e3f47e16aba.wav ...
+Detected language: English
+  0%|          | 0/39713 [00:00<?, ?frames/s]  8%|▊         | 2984/39713 [00:00<00:09, 4034.68frames/s] 14%|█▍        | 5660/39713 [00:01<00:08, 4135.57frames/s] 21%|██▏       | 8464/39713 [00:02<00:07, 4054.57frames/s] 28%|██▊       | 11256/39713 [00:02<00:07, 3973.30frames/s] 36%|███▌      | 14152/39713 [00:03<00:06, 3755.11frames/s] 43%|████▎     | 16900/39713 [00:04<00:05, 4015.01frames/s] 49%|████▉     | 19412/39713 [00:04<00:05, 3976.25frames/s] 56%|█████▌    | 22224/39713 [00:05<00:04, 3993.86frames/s] 62%|██████▏   | 24688/39713 [00:06<00:03, 3937.88frames/s] 70%|██████▉   | 27612/39713 [00:06<00:02, 4057.48frames/s] 77%|███████▋  | 30464/39713 [00:07<00:02, 4208.25frames/s] 84%|████████▍ | 33452/39713 [00:08<00:01, 3888.64frames/s] 92%|█████████▏| 36404/39713 [00:09<00:00, 3954.94frames/s] 98%|█████████▊| 38948/39713 [00:09<00:00, 4084.46frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3768.69frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3953.79frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'world problems']
+Keywords detected: ['artificial intelligence', 'intelligence', 'artificial', 'Google assistance', 'robot']
+Keywords detected: ['human intelligence', 'artificial intelligence', 'intelligence', 'human', 'artificial']
+Keywords detected: ['human intelligence', 'left the vehicle', 'vehicle is coming', 'coming right friend', 'friend back']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:51990 - "POST /summarize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52039 - "OPTIONS /chat HTTP/1.1" 200 OK
+Loading Lightning-Fast QA Module (TF-IDF Search)...
+INFO:     127.0.0.1:52039 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52042 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52052 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52062 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52075 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52089 - "POST /chat HTTP/1.1" 200 OK
+[download]   0.0% of    6.72MiB at  522.98KiB/s ETA 00:13Downloading audio from https://youtu.be/Fo2iyeBZtW4?si=Ic2Q_2bmgaqdbpon...
+[download]   0.0% of    6.72MiB at 1010.43KiB/s ETA 00:06[download]   0.1% of    6.72MiB at    2.16MiB/s ETA 00:03[download]   0.2% of    6.72MiB at    4.39MiB/s ETA 00:01[download]   0.5% of    6.72MiB at    4.89MiB/s ETA 00:01[download]   0.9% of    6.72MiB at    5.33MiB/s ETA 00:01[download]   1.8% of    6.72MiB at    6.32MiB/s ETA 00:01[download]   3.7% of    6.72MiB at    8.83MiB/s ETA 00:00[download]   7.4% of    6.72MiB at    7.67MiB/s ETA 00:00[download]  14.9% of    6.72MiB at    7.29MiB/s ETA 00:00[download]  29.8% of    6.72MiB at    7.04MiB/s ETA 00:00[download]  59.5% of    6.72MiB at    6.91MiB/s ETA 00:00[download] 100.0% of    6.72MiB at    6.85MiB/s ETA 00:00[download] 100% of    6.72MiB in 00:00:01 at 6.56MiB/s                                                         Transcribing audio...
+Transcribing /tmp/bb126c42-c932-4695-a6c0-500d641a7253.wav ...
+Detected language: English
+  0%|          | 0/39713 [00:00<?, ?frames/s]  8%|▊         | 2984/39713 [00:00<00:09, 3767.01frames/s] 14%|█▍        | 5660/39713 [00:01<00:10, 3373.47frames/s] 21%|██▏       | 8464/39713 [00:02<00:08, 3525.50frames/s] 28%|██▊       | 11256/39713 [00:03<00:08, 3243.13frames/s] 36%|███▌      | 14152/39713 [00:04<00:08, 3165.63frames/s] 43%|████▎     | 16900/39713 [00:05<00:06, 3281.16frames/s] 49%|████▉     | 19412/39713 [00:05<00:06, 3263.61frames/s] 56%|█████▌    | 22224/39713 [00:06<00:05, 3336.77frames/s] 62%|██████▏   | 24688/39713 [00:07<00:04, 3175.68frames/s] 70%|██████▉   | 27612/39713 [00:08<00:03, 3425.84frames/s] 77%|███████▋  | 30464/39713 [00:09<00:02, 3423.65frames/s] 84%|████████▍ | 33452/39713 [00:10<00:01, 3264.45frames/s] 92%|█████████▏| 36404/39713 [00:11<00:01, 3177.48frames/s] 98%|█████████▊| 38948/39713 [00:11<00:00, 3413.50frames/s]100%|██████████| 39713/39713 [00:12<00:00, 3071.49frames/s]100%|██████████| 39713/39713 [00:12<00:00, 3268.79frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'world problems']
+Keywords detected: ['artificial intelligence', 'intelligence', 'artificial', 'Google assistance', 'robot']
+Keywords detected: ['human intelligence', 'artificial intelligence', 'intelligence', 'human', 'artificial']
+Keywords detected: ['human intelligence', 'left the vehicle', 'vehicle is coming', 'coming right friend', 'friend back']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:52097 - "POST /summarize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52139 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52149 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52153 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52159 - "POST /chat HTTP/1.1" 200 OK
+[download]   0.0% of    6.72MiB at  808.46KiB/s ETA 00:08Downloading audio from https://youtu.be/Fo2iyeBZtW4?si=Ic2Q_2bmgaqdbpon...
+[download]   0.0% of    6.72MiB at    1.31MiB/s ETA 00:05[download]   0.1% of    6.72MiB at    2.76MiB/s ETA 00:02[download]   0.2% of    6.72MiB at    5.52MiB/s ETA 00:01[download]   0.5% of    6.72MiB at    4.30MiB/s ETA 00:01[download]   0.9% of    6.72MiB at    5.49MiB/s ETA 00:01[download]   1.8% of    6.72MiB at    7.73MiB/s ETA 00:00[download]   3.7% of    6.72MiB at    9.29MiB/s ETA 00:00[download]   7.4% of    6.72MiB at    7.70MiB/s ETA 00:00[download]  14.9% of    6.72MiB at    7.23MiB/s ETA 00:00[download]  29.8% of    6.72MiB at    7.00MiB/s ETA 00:00[download]  59.5% of    6.72MiB at    6.51MiB/s ETA 00:00[download] 100.0% of    6.72MiB at    5.89MiB/s ETA 00:00[download] 100% of    6.72MiB in 00:00:01 at 5.65MiB/s                                                         Transcribing audio...
+Transcribing /tmp/2b2483ac-c3f1-4d5d-b430-6cea3ce7066f.wav ...
+Detected language: English
+  0%|          | 0/39713 [00:00<?, ?frames/s]  8%|▊         | 2984/39713 [00:00<00:10, 3495.44frames/s] 14%|█▍        | 5660/39713 [00:01<00:10, 3211.60frames/s] 21%|██▏       | 8464/39713 [00:02<00:08, 3518.92frames/s] 28%|██▊       | 11256/39713 [00:03<00:09, 3129.63frames/s] 36%|███▌      | 14152/39713 [00:04<00:08, 3095.48frames/s] 43%|████▎     | 16900/39713 [00:05<00:07, 3178.58frames/s] 49%|████▉     | 19412/39713 [00:06<00:06, 3176.34frames/s] 56%|█████▌    | 22224/39713 [00:06<00:05, 3218.23frames/s] 62%|██████▏   | 24688/39713 [00:07<00:04, 3126.10frames/s] 70%|██████▉   | 27612/39713 [00:08<00:03, 3392.11frames/s] 77%|███████▋  | 30464/39713 [00:09<00:02, 3343.75frames/s] 84%|████████▍ | 33452/39713 [00:10<00:01, 3251.79frames/s] 92%|█████████▏| 36404/39713 [00:11<00:01, 3214.08frames/s] 98%|█████████▊| 38948/39713 [00:11<00:00, 3424.52frames/s]100%|██████████| 39713/39713 [00:12<00:00, 3046.95frames/s]100%|██████████| 39713/39713 [00:12<00:00, 3214.79frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'world problems']
+Keywords detected: ['artificial intelligence', 'intelligence', 'artificial', 'Google assistance', 'robot']
+Keywords detected: ['human intelligence', 'artificial intelligence', 'intelligence', 'human', 'artificial']
+Keywords detected: ['human intelligence', 'left the vehicle', 'vehicle is coming', 'coming right friend', 'friend back']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:52165 - "POST /summarize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52165 - "OPTIONS /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    6.72MiB at  Unknown B/s ETA UnknownDownloading audio from https://youtu.be/Fo2iyeBZtW4?si=Ic2Q_2bmgaqdbpon...
+[download]   0.0% of    6.72MiB at  Unknown B/s ETA Unknown[download]   0.1% of    6.72MiB at  Unknown B/s ETA Unknown[download]   0.2% of    6.72MiB at   14.46MiB/s ETA 00:00  [download]   0.5% of    6.72MiB at    4.70MiB/s ETA 00:01[download]   0.9% of    6.72MiB at    5.57MiB/s ETA 00:01[download]   1.8% of    6.72MiB at    7.71MiB/s ETA 00:00[download]   3.7% of    6.72MiB at    9.38MiB/s ETA 00:00[download]   7.4% of    6.72MiB at    7.32MiB/s ETA 00:00[download]  14.9% of    6.72MiB at    7.22MiB/s ETA 00:00[download]  29.8% of    6.72MiB at    7.01MiB/s ETA 00:00[download]  59.5% of    6.72MiB at    6.86MiB/s ETA 00:00[download] 100.0% of    6.72MiB at    6.84MiB/s ETA 00:00[download] 100% of    6.72MiB in 00:00:01 at 6.69MiB/s                                                         Transcribing audio...
+Transcribing /tmp/14802831-2a93-4a58-9c34-6daf51d10652.wav ...
+Detected language: English
+  0%|          | 0/39713 [00:00<?, ?frames/s]  8%|▊         | 2984/39713 [00:00<00:09, 3686.53frames/s] 14%|█▍        | 5660/39713 [00:01<00:09, 3711.69frames/s] 21%|██▏       | 8464/39713 [00:02<00:07, 3926.83frames/s] 28%|██▊       | 11256/39713 [00:02<00:07, 3957.82frames/s] 36%|███▌      | 14152/39713 [00:03<00:06, 3788.23frames/s] 43%|████▎     | 16900/39713 [00:04<00:05, 3924.26frames/s] 49%|████▉     | 19412/39713 [00:04<00:04, 4070.51frames/s] 56%|█████▌    | 22224/39713 [00:05<00:04, 4032.91frames/s] 62%|██████▏   | 24688/39713 [00:06<00:03, 4003.90frames/s] 70%|██████▉   | 27612/39713 [00:06<00:02, 4278.57frames/s] 77%|███████▋  | 30464/39713 [00:07<00:02, 4433.73frames/s] 84%|████████▍ | 33452/39713 [00:08<00:01, 3730.74frames/s] 92%|█████████▏| 36404/39713 [00:09<00:00, 3666.72frames/s] 98%|█████████▊| 38948/39713 [00:10<00:00, 3560.38frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3391.90frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3807.38frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'world problems']
+Keywords detected: ['artificial intelligence', 'intelligence', 'artificial', 'Google assistance', 'robot']
+Keywords detected: ['human intelligence', 'artificial intelligence', 'intelligence', 'human', 'artificial']
+Keywords detected: ['human intelligence', 'left the vehicle', 'vehicle is coming', 'coming right friend', 'friend back']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:52165 - "POST /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    6.72MiB at  Unknown B/s ETA UnknownDownloading audio from https://youtu.be/Fo2iyeBZtW4?si=Ic2Q_2bmgaqdbpon...
+[download]   0.0% of    6.72MiB at    1.47MiB/s ETA 00:04  [download]   0.1% of    6.72MiB at    3.07MiB/s ETA 00:02[download]   0.2% of    6.72MiB at    6.10MiB/s ETA 00:01[download]   0.5% of    6.72MiB at    4.19MiB/s ETA 00:01[download]   0.9% of    6.72MiB at    5.97MiB/s ETA 00:01[download]   1.8% of    6.72MiB at    7.86MiB/s ETA 00:00[download]   3.7% of    6.72MiB at    9.14MiB/s ETA 00:00[download]   7.4% of    6.72MiB at    7.84MiB/s ETA 00:00[download]  14.9% of    6.72MiB at    7.29MiB/s ETA 00:00[download]  29.8% of    6.72MiB at    7.04MiB/s ETA 00:00[download]  59.5% of    6.72MiB at    6.91MiB/s ETA 00:00[download] 100.0% of    6.72MiB at    6.86MiB/s ETA 00:00[download] 100% of    6.72MiB in 00:00:01 at 6.51MiB/s                                                         Transcribing audio...
+Transcribing /tmp/49348cf0-791b-4212-8436-5e4e3f4cc85b.wav ...
+Detected language: English
+  0%|          | 0/39713 [00:00<?, ?frames/s]  8%|▊         | 2984/39713 [00:00<00:10, 3635.05frames/s] 14%|█▍        | 5660/39713 [00:01<00:08, 3820.37frames/s] 21%|██▏       | 8464/39713 [00:02<00:08, 3893.79frames/s] 28%|██▊       | 11256/39713 [00:02<00:07, 3796.51frames/s] 36%|███▌      | 14152/39713 [00:03<00:06, 3674.97frames/s] 43%|████▎     | 16900/39713 [00:04<00:05, 3835.05frames/s] 49%|████▉     | 19412/39713 [00:05<00:05, 3865.41frames/s] 56%|█████▌    | 22224/39713 [00:05<00:04, 3768.99frames/s] 62%|██████▏   | 24688/39713 [00:06<00:03, 3758.02frames/s] 70%|██████▉   | 27612/39713 [00:07<00:03, 3981.41frames/s] 77%|███████▋  | 30464/39713 [00:07<00:02, 4064.50frames/s] 84%|████████▍ | 33452/39713 [00:08<00:01, 3614.63frames/s] 92%|█████████▏| 36404/39713 [00:09<00:00, 3541.08frames/s] 98%|█████████▊| 38948/39713 [00:10<00:00, 3499.06frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3306.40frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3668.75frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'world problems']
+Keywords detected: ['artificial intelligence', 'intelligence', 'artificial', 'Google assistance', 'robot']
+Keywords detected: ['human intelligence', 'artificial intelligence', 'intelligence', 'human', 'artificial']
+Keywords detected: ['human intelligence', 'left the vehicle', 'vehicle is coming', 'coming right friend', 'friend back']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:52233 - "POST /summarize HTTP/1.1" 200 OK
+[download]   0.0% of    6.72MiB at  522.26KiB/s ETA 00:13Downloading audio from https://youtu.be/Fo2iyeBZtW4?si=Ic2Q_2bmgaqdbpon...
+[download]   0.0% of    6.72MiB at  993.36KiB/s ETA 00:06[download]   0.1% of    6.72MiB at    2.11MiB/s ETA 00:03[download]   0.2% of    6.72MiB at    4.28MiB/s ETA 00:01[download]   0.5% of    6.72MiB at    5.55MiB/s ETA 00:01[download]   0.9% of    6.72MiB at    6.04MiB/s ETA 00:01[download]   1.8% of    6.72MiB at    9.44MiB/s ETA 00:00[download]   3.7% of    6.72MiB at    8.88MiB/s ETA 00:00[download]   7.4% of    6.72MiB at    7.81MiB/s ETA 00:00[download]  14.9% of    6.72MiB at    7.26MiB/s ETA 00:00[download]  29.8% of    6.72MiB at    7.00MiB/s ETA 00:00[download]  59.5% of    6.72MiB at    6.88MiB/s ETA 00:00[download] 100.0% of    6.72MiB at    6.39MiB/s ETA 00:00[download] 100% of    6.72MiB in 00:00:01 at 6.26MiB/s                                                         Transcribing audio...
+Transcribing /tmp/871d3a37-fc05-44b0-bf8b-403429c9a01c.wav ...
+Detected language: English
+  0%|          | 0/39713 [00:00<?, ?frames/s]  8%|▊         | 2984/39713 [00:00<00:09, 3853.65frames/s] 14%|█▍        | 5660/39713 [00:01<00:09, 3757.02frames/s] 21%|██▏       | 8464/39713 [00:02<00:07, 3934.29frames/s] 28%|██▊       | 11256/39713 [00:02<00:07, 3805.63frames/s] 36%|███▌      | 14152/39713 [00:03<00:06, 3734.93frames/s] 43%|████▎     | 16900/39713 [00:04<00:05, 3926.23frames/s] 49%|████▉     | 19412/39713 [00:05<00:05, 3866.53frames/s] 56%|█████▌    | 22224/39713 [00:05<00:04, 3885.09frames/s] 62%|██████▏   | 24688/39713 [00:06<00:03, 3906.47frames/s] 70%|██████▉   | 27612/39713 [00:07<00:02, 4052.73frames/s] 77%|███████▋  | 30464/39713 [00:07<00:02, 4206.86frames/s] 84%|████████▍ | 33452/39713 [00:08<00:01, 3788.11frames/s] 92%|█████████▏| 36404/39713 [00:09<00:00, 3704.62frames/s] 98%|█████████▊| 38948/39713 [00:10<00:00, 3672.53frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3270.32frames/s]100%|██████████| 39713/39713 [00:10<00:00, 3739.25frames/s]
+Chunking transcript...
+Summarizing blocks...
+Keywords detected: ['artificial intelligence', 'artificial', 'intelligence', 'students welcome back', 'world problems']
+Keywords detected: ['artificial intelligence', 'intelligence', 'artificial', 'Google assistance', 'robot']
+Keywords detected: ['human intelligence', 'artificial intelligence', 'intelligence', 'human', 'artificial']
+Keywords detected: ['human intelligence', 'left the vehicle', 'vehicle is coming', 'coming right friend', 'friend back']
+Reducing chunks into executive summary...
+INFO:     127.0.0.1:52285 - "POST /summarize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52328 - "OPTIONS /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52328 - "POST /chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52330 - "POST /chat HTTP/1.1" 200 OK

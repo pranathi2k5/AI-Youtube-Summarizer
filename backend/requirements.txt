@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+yt-dlp
+openai-whisper
+sumy
+deep-translator
+nltk
+yake
+wikipedia
+pydantic
+python-dotenv
