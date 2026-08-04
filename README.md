@@ -1,11 +1,74 @@
 # Multilingual Timestamp-Aware YouTube Video Summarizer
 
-A full-stack web application that downloads a YouTube video's audio, transcribes it locally using OpenAI Whisper, and summarizes it using a **free local LLM via Ollama** — no API keys or internet required for AI features.
+An AI-powered full-stack web application that automatically downloads a YouTube video's audio, transcribes it locally using OpenAI Whisper, and generates concise multilingual summaries using a locally hosted LLM through Ollama.
 
-Supports: **English**, **Hindi (Devanagari)**, and **Telugu script** output.  
-Features: **Clickable timestamps** that open the video at the exact summarized moment.
+The application supports **English, Hindi (Devanagari), and Telugu** output and provides **clickable timestamps** that take users directly to the corresponding moment in the YouTube video.
+
+## ✨ Features
+
+- 🎥 YouTube video processing using `yt-dlp`
+- 🎙️ Local speech-to-text transcription using **OpenAI Whisper**
+- 🤖 Local LLM-based summarization using **Mistral via Ollama**
+- 🌐 Multilingual output:
+  - English
+  - Hindi (Devanagari)
+  - Telugu
+- ⏱️ Timestamp-aware summaries
+- 🔗 Clickable timestamps that open the video at the corresponding moment
+- 🧩 Intelligent transcript chunking for long videos
+- 🔒 Local AI inference without requiring external LLM APIs or API keys
+- 📚 FastAPI backend with interactive Swagger documentation
+- ⚛️ React frontend
+
+## 🏗️ System Architecture
+
+```text
+                 YouTube Video URL
+                        │
+                        ▼
+                   yt-dlp
+                        │
+                        ▼
+                 Audio Extraction
+                        │
+                      FFmpeg
+                        │
+                        ▼
+                WAV Audio File
+                        │
+                        ▼
+                 OpenAI Whisper
+                        │
+                        ▼
+             Timestamped Transcript
+                        │
+                        ▼
+               Transcript Chunking
+                        │
+                        ▼
+              2-Minute Logical Blocks
+                        │
+                        ▼
+              Mistral via Ollama
+                        │
+                        ▼
+             Structured Summaries
+              + Headings + Timestamps
+                        │
+                        ▼
+                  React Frontend
+                        │
+                        ▼
+             Interactive Summary
 
 ---
+## 🛠️ Tech Stack
+
+- **Frontend:** React, JavaScript
+- **Backend:** Python, FastAPI
+- **Speech-to-Text:** OpenAI Whisper
+- **LLM:** Mistral via Ollama
+- **Media Processing:** yt-dlp, FFmpeg
 
 ## Prerequisites (install once)
 
@@ -56,21 +119,15 @@ npm run dev
 > Frontend runs at: `http://localhost:5173`
 
 ---
+## 📸 Screenshots
 
-## How It Works (Viva Notes)
+### Video Input
+![Video Input](screenshots/input.png)
 
-1. **Audio Extraction** → `yt-dlp` downloads best audio, `ffmpeg` converts to `.wav`
-2. **Transcription** → Whisper `base` model runs locally, outputs segments with timestamps
-3. **Chunking** → `processor.py` merges tiny segments into 2-minute logical blocks
-4. **Summarization** → `mistral` model (via Ollama) generates heading + bullet points in chosen language
-5. **Frontend** → React displays results with clickable timestamp badges
+### Generated Summary
+![Summary](screenshots/summary.png)
 
----
+### Timestamp Navigation
+![Timestamp](screenshots/timestamp.png)
 
-## Changing the Ollama Model
 
-In `backend/summarizer.py` and `backend/translator.py`, change the `OLLAMA_MODEL` variable:
-```python
-OLLAMA_MODEL = "llama3"   # or "gemma2", "phi3", etc.
-```
-Then pull that model: `ollama pull llama3`
